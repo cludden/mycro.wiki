@@ -2,7 +2,7 @@
 Welcome to the `restify-microservice` wiki!  
 
 ## Table Of Contents
-1. Getting Started
+1. [[Getting Started]]
 3. Configuring your app
 4. Controllers
 5. Routing (Part I)
